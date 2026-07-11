@@ -1,0 +1,13 @@
+{
+    "prediction_prob": 0.9841014742851257,
+    "top_3_features": [
+        "credit_score",
+        "income_per_age",
+        "debt_to_income_ratio"
+    ],
+    "reason_codes": [
+        "Credit score is below minimum threshold",
+        "Income is not sufficient",
+        "DTI ratio exceeds thresholds"
+    ]
+}

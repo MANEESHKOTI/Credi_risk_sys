@@ -1,0 +1,6 @@
+{
+    "optimal_threshold": 0.6500000000000001,
+    "max_expected_profit": 44720000.0,
+    "assumed_loss_given_default": -7000.0,
+    "assumed_profit_if_paid": 1500.0
+}

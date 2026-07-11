@@ -1,0 +1,5 @@
+{
+    "protected_class_definition": "Age < 25",
+    "disparate_impact_ratio": 0.6758747726817432,
+    "equal_opportunity_difference": 0.18102961997926947
+}

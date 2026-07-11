@@ -1,0 +1,17 @@
+[
+    "income",
+    "loan_amount",
+    "credit_score",
+    "total_monthly_debt",
+    "revolving_credit_limit",
+    "revolving_credit_balance",
+    "term",
+    "debt_to_income_ratio",
+    "credit_utilization",
+    "payment_to_income",
+    "income_per_age",
+    "credit_score_to_income",
+    "revolving_balance_to_income",
+    "is_missing_income",
+    "is_missing_credit_score"
+]

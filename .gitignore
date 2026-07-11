@@ -1,0 +1,28 @@
+# Environment variables
+.env
+.env.*
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Models and Large Datasets
+# Exclude the serialized models and raw/processed CSV data to keep the git history clean
+data/raw/*.csv
+data/processed/*.csv
+models/*.pkl
+
+# Notebooks checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# IDE files
+.vscode/
+.idea/
+.DS_Store
